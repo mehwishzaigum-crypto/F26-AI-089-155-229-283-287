@@ -12,9 +12,21 @@
 
 ## Idea
 
-One sentence: [To be completed by Member 5]
+One sentence: Smart Study Planner Agent is an intelligent system that helps students organize their study tasks, manage their time, prioritize subjects, and generate personalized study schedules.
 
-Who uses it and why: [To be completed by Member 5]
+Who uses it and why: This system is designed for university and college students who want to manage their studies effectively. Students can use it to organize their subjects, exam dates, assignments, and available study hours.
+
+### Problem Statement
+
+Many students face difficulties managing their study time, completing assignments on time, and preparing for exams. They often struggle to decide which subject needs more attention.
+
+### Objectives
+
+- To help students manage their study tasks.
+- To create personalized study schedules.
+- To prioritize subjects according to deadlines and difficulty.
+- To track completed and pending tasks.
+- To improve students' time management.
 
 ## Agent Design
 Agent Design
