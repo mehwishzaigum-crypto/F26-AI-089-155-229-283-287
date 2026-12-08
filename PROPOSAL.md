@@ -17,13 +17,44 @@ One sentence: [To be completed by Member 5]
 Who uses it and why: [To be completed by Member 5]
 
 ## Agent Design
+Agent Design
 
-What it perceives (input): [To be completed by Member 3]
+1. What it perceives (Input)
 
-How it decides: [To be completed by Member 3]
+The Smart Study Planner Agent collects the following information from students:
 
-What it does (output / action): [To be completed by Member 3]
+- Student's subject names.
+- Upcoming examination dates.
+- Assignment deadlines.
+- Subject difficulty levels (Easy, Medium, Hard).
+- Available study hours per day.
+- Completed and pending study tasks.
 
+2. How it decides (Decision Making)
+
+The agent uses rule-based decision-making to prepare a suitable study schedule.
+
+1. It checks upcoming examination dates and assignment deadlines.
+2. It identifies difficult subjects that need more attention.
+3. It gives higher priority to urgent and difficult tasks.
+4. It checks the student's available daily study hours.
+5. It distributes study time among different subjects.
+6. It reschedules incomplete tasks for the next available study session.
+
+3. What it does (Output / Action)
+
+The agent performs the following actions:
+
+- Generates a personalized daily study timetable.
+- Displays prioritized study tasks.
+- Shows completed and pending assignments.
+- Updates the timetable when tasks are incomplete.
+- Provides study progress summaries.
+- Suggests improvements to help students manage their study time.
+
+Agent's Goal
+
+The main goal of the Smart Study Planner Agent is to help students manage their study activities, complete tasks on time, and prepare effectively for examinations.
 ### Diagram
 
 [To be completed by Member 4]
