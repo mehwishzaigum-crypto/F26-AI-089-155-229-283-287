@@ -57,18 +57,35 @@ Agent's Goal
 The main goal of the Smart Study Planner Agent is to help students manage their study activities, complete tasks on time, and prepare effectively for examinations.
 ### Diagram
 
-[To be completed by Member 4]
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[Enter Subjects and Deadlines]
+    B --> C[Enter Available Study Hours]
+    C --> D[Analyze Study Tasks]
+    D --> E[Calculate Task Priorities]
+    E --> F[Generate Study Timetable]
+    F --> G[Student Follows Schedule]
+    G --> H[Track Study Progress]
+    H --> I{All Tasks Completed?}
+    I -->|No| J[Update Study Timetable]
+    J --> G
+    I -->|Yes| K[Generate Progress Report]
+    K --> L([End])
+```
+
 
 ## Tools and Libraries
 
 | Need | What we will use |
 |---|---|
-| Getting data | [Member 4] |
-| Processing | [Member 4] |
-| Decision making | [Member 4] |
-| Output | [Member 4] |
+| Getting data | Python input |
+| Processing | Python |
+| Decision making | Rule-based logic |
+| Output | Study timetable and progress report |
 
-How to run it: [To be completed by Member 4]
+How to run it: Open the project folder in VS Code, install the required dependencies, and run the main Python script. The exact script name and command will be added when the project structure is created.
+
 
 ## Constraints Check
 
